@@ -61,3 +61,4 @@
 {"time": "2026-11-30T09:48:14-05:00", "event": "achat", "symbol": "AMZN", "qty": 29, "entry": 258.62, "stop": 256.92, "target": 262.0, "max_loss": 49.3, "reward_risk": 1.99, "order_id": "401bc2d5-cfb1-4cdf-9aa6-03babf0acc32"}
 {"time": "2026-11-30T09:56:06-05:00", "event": "position_fermee", "symbol": "AMZN", "qty": 29.0, "entree": 258.63, "sortie": 256.93, "resultat": -49.26, "par": "stop"}
 {"time": "2026-11-30T10:13:16-05:00", "event": "achat", "symbol": "GOOGL", "qty": 17, "entry": 284.04, "stop": 281.1, "target": 289.92, "max_loss": 49.98, "reward_risk": 2.0, "order_id": "ed7add8a-d83c-43ba-8c56-9f8f3e3f5e95"}
+{"time": "2026-11-30T11:18:26-05:00", "event": "position_fermee", "symbol": "GOOGL", "qty": 17.0, "entree": 284.28, "sortie": 289.92, "resultat": 96.02, "par": "objectif"}
