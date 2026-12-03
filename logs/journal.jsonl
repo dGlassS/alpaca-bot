@@ -76,3 +76,5 @@
 {"time": "2026-12-03T09:48:09-05:00", "event": "achat", "symbol": "TSLA", "qty": 15, "entry": 423.72, "stop": 420.45, "target": 430.26, "max_loss": 49.05, "reward_risk": 2.0, "order_id": "aaceadeb-09c7-436d-b765-6805437a3dab"}
 {"time": "2026-12-03T09:56:14-05:00", "event": "achat", "symbol": "SPY", "qty": 13, "entry": 735.9, "stop": 734.25, "target": 739.2, "max_loss": 21.45, "reward_risk": 2.0, "order_id": "3f9a7912-3c09-4cff-b780-d98875bc563b"}
 {"time": "2026-12-03T11:05:48-05:00", "event": "position_fermee", "symbol": "SPY", "qty": 13.0, "entree": 735.84, "sortie": 739.25, "resultat": 44.36, "par": "objectif"}
+{"time": "2026-12-03T15:13:13-05:00", "event": "flatten", "reason": "fin de séance", "positions": ["TSLA"], "restantes": []}
+{"time": "2026-12-03T15:13:33-05:00", "event": "position_fermee", "symbol": "TSLA", "qty": 1.0, "entree": 423.65, "sortie": 424.29, "resultat": 0.64, "par": "fermeture"}
