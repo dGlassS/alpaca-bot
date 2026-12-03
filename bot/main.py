@@ -49,6 +49,11 @@ class Bot:
         now_pos = {p.symbol: (float(p.qty), float(p.avg_entry_price))
                    for p in self.trading.get_all_positions()}
         gone = [s for s in self._positions if s not in now_pos]
+        # Vente partielle (par ex. l'objectif n'a été exécuté que sur une partie des actions).
+        for s, (qty, entry) in self._positions.items():
+            if s in now_pos and now_pos[s][0] < qty:
+                self.record("vente_partielle", symbol=s, qty_vendue=qty - now_pos[s][0],
+                            qty_restante=now_pos[s][0], entree=round(entry, 2))
         if gone:
             orders = self.trading.get_orders(GetOrdersRequest(
                 status=QueryOrderStatus.CLOSED, after=session_open, limit=500, nested=True))
