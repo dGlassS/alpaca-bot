@@ -78,3 +78,4 @@
 {"time": "2026-12-03T11:05:48-05:00", "event": "position_fermee", "symbol": "SPY", "qty": 13.0, "entree": 735.84, "sortie": 739.25, "resultat": 44.36, "par": "objectif"}
 {"time": "2026-12-03T15:13:13-05:00", "event": "flatten", "reason": "fin de séance", "positions": ["TSLA"], "restantes": []}
 {"time": "2026-12-03T15:13:33-05:00", "event": "position_fermee", "symbol": "TSLA", "qty": 1.0, "entree": 423.65, "sortie": 424.29, "resultat": 0.64, "par": "fermeture"}
+{"time": "2026-12-04T09:38:29-05:00", "event": "demarrage", "mode": "paper", "watchlist": ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "AMD", "TSLA", "META", "AMZN", "GOOGL"]}
