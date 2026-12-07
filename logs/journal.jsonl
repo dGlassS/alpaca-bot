@@ -83,3 +83,5 @@
 {"time": "2026-12-07T09:46:06-05:00", "event": "achat", "symbol": "MSFT", "qty": 12, "entry": 459.64, "stop": 455.77, "target": 467.38, "max_loss": 46.44, "reward_risk": 2.0, "order_id": "945132f9-a15e-49b4-8b36-a065cf60a297"}
 {"time": "2026-12-07T09:47:48-05:00", "event": "position_fermee", "symbol": "MSFT", "qty": 12.0, "entree": 459.76, "sortie": 455.66, "resultat": -49.2, "par": "stop"}
 {"time": "2026-12-07T10:04:11-05:00", "event": "achat", "symbol": "NVDA", "qty": 26, "entry": 130.31, "stop": 128.43, "target": 134.07, "max_loss": 48.88, "reward_risk": 2.0, "order_id": "3b0c7037-6c93-422a-85ec-1a99a770164c"}
+{"time": "2026-12-07T15:13:22-05:00", "event": "flatten", "reason": "fin de séance", "positions": ["NVDA"], "restantes": []}
+{"time": "2026-12-07T15:13:43-05:00", "event": "position_fermee", "symbol": "NVDA", "qty": 26.0, "entree": 130.0, "sortie": 130.22, "resultat": 5.69, "par": "fermeture"}
