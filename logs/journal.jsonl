@@ -79,3 +79,6 @@
 {"time": "2026-12-03T15:13:13-05:00", "event": "flatten", "reason": "fin de séance", "positions": ["TSLA"], "restantes": []}
 {"time": "2026-12-03T15:13:33-05:00", "event": "position_fermee", "symbol": "TSLA", "qty": 1.0, "entree": 423.65, "sortie": 424.29, "resultat": 0.64, "par": "fermeture"}
 {"time": "2026-12-04T09:38:29-05:00", "event": "demarrage", "mode": "paper", "watchlist": ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "AMD", "TSLA", "META", "AMZN", "GOOGL"]}
+{"time": "2026-12-07T09:37:59-05:00", "event": "demarrage", "mode": "paper", "watchlist": ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "AMD", "TSLA", "META", "AMZN", "GOOGL"]}
+{"time": "2026-12-07T09:46:06-05:00", "event": "achat", "symbol": "MSFT", "qty": 12, "entry": 459.64, "stop": 455.77, "target": 467.38, "max_loss": 46.44, "reward_risk": 2.0, "order_id": "945132f9-a15e-49b4-8b36-a065cf60a297"}
+{"time": "2026-12-07T09:47:48-05:00", "event": "position_fermee", "symbol": "MSFT", "qty": 12.0, "entree": 459.76, "sortie": 455.66, "resultat": -49.2, "par": "stop"}
