@@ -85,3 +85,6 @@
 {"time": "2026-12-07T10:04:11-05:00", "event": "achat", "symbol": "NVDA", "qty": 26, "entry": 130.31, "stop": 128.43, "target": 134.07, "max_loss": 48.88, "reward_risk": 2.0, "order_id": "3b0c7037-6c93-422a-85ec-1a99a770164c"}
 {"time": "2026-12-07T15:13:22-05:00", "event": "flatten", "reason": "fin de séance", "positions": ["NVDA"], "restantes": []}
 {"time": "2026-12-07T15:13:43-05:00", "event": "position_fermee", "symbol": "NVDA", "qty": 26.0, "entree": 130.0, "sortie": 130.22, "resultat": 5.69, "par": "fermeture"}
+{"time": "2026-12-08T09:38:06-05:00", "event": "demarrage", "mode": "paper", "watchlist": ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "AMD", "TSLA", "META", "AMZN", "GOOGL"]}
+{"time": "2026-12-08T09:46:13-05:00", "event": "achat", "symbol": "SPY", "qty": 13, "entry": 724.59, "stop": 723.26, "target": 727.25, "max_loss": 17.29, "reward_risk": 2.0, "order_id": "84bf6e4e-4690-4dbd-a36d-85760bde0754"}
+{"time": "2026-12-08T09:46:13-05:00", "event": "achat", "symbol": "QQQ", "qty": 15, "entry": 649.98, "stop": 647.81, "target": 654.32, "max_loss": 32.55, "reward_risk": 2.0, "order_id": "1e3add71-3ac6-4d10-b0d3-b1f72fa9575c"}
