@@ -94,3 +94,4 @@
 {"time": "2026-12-09T09:46:19-05:00", "event": "achat", "symbol": "SPY", "qty": 13, "entry": 726.59, "stop": 724.25, "target": 731.26, "max_loss": 30.42, "reward_risk": 2.0, "order_id": "f623d233-5b14-4656-ae17-28c5adbb4f26"}
 {"time": "2026-12-09T09:54:04-05:00", "event": "achat", "symbol": "QQQ", "qty": 15, "entry": 652.7, "stop": 649.61, "target": 658.88, "max_loss": 46.35, "reward_risk": 2.0, "order_id": "364ab13b-eb51-4149-b793-c5aacc8e8295"}
 {"time": "2026-12-09T10:30:53-05:00", "event": "position_fermee", "symbol": "SPY", "qty": 13.0, "entree": 725.97, "sortie": 724.22, "resultat": -22.7, "par": "stop"}
+{"time": "2026-12-09T14:00:18-05:00", "event": "position_fermee", "symbol": "QQQ", "qty": 15.0, "entree": 652.79, "sortie": 649.5, "resultat": -49.32, "par": "stop"}
