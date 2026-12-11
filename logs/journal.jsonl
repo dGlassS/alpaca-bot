@@ -101,3 +101,4 @@
 {"time": "2026-12-10T10:07:11-05:00", "event": "position_fermee", "symbol": "META", "qty": 5.0, "entree": 669.06, "sortie": 662.57, "resultat": -32.46, "par": "stop"}
 {"time": "2026-12-10T10:31:11-05:00", "event": "vente_partielle", "symbol": "TSLA", "qty_vendue": 2.0, "qty_restante": 7.0, "entree": 358.0}
 {"time": "2026-12-10T10:31:32-05:00", "event": "position_fermee", "symbol": "TSLA", "qty": 7.0, "entree": 358.0, "sortie": 352.7, "resultat": -37.1, "par": "stop"}
+{"time": "2026-12-11T09:38:00-05:00", "event": "demarrage", "mode": "paper", "watchlist": ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "AMD", "TSLA", "META", "AMZN", "GOOGL"]}
