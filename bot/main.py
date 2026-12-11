@@ -20,7 +20,7 @@ from alpaca.trading.requests import (
 
 from .config import Settings
 from .risk import DayState, check_entry
-from .strategy import Bar, breakout_plan, size_plan
+from .strategy import Bar, breakout_plan, market_ok, size_plan
 
 NY = ZoneInfo("America/New_York")
 log = logging.getLogger("bot")
@@ -41,6 +41,7 @@ class Bot:
         self._seen_open = False
         self._leftovers_checked_for = None
         self._errors_logged = set()
+        self._market_blocked_for = None
         self._end_ny = None   # heure de fin du créneau (New York), si on doit tout fermer avant
         self._positions = {}  # symbole -> (quantité, prix moyen d'achat), vu au tour précédent
 
@@ -146,7 +147,8 @@ class Bot:
                                start=start, feed=DataFeed.IEX)
         out = {}
         for sym, rows in self.data.get_stock_bars(req).data.items():
-            out[sym] = [Bar(r.timestamp.astimezone(NY), r.open, r.high, r.low, r.close) for r in rows]
+            out[sym] = [Bar(r.timestamp.astimezone(NY), r.open, r.high, r.low, r.close, float(r.volume or 0))
+                        for r in rows]
         return out
 
     def last_prices(self, symbols) -> dict:
@@ -207,7 +209,12 @@ class Bot:
         candidates = [s for s in strat.watchlist if s not in day.symbols_today | day.open_symbols]
         if not candidates:
             return self.s.poll_seconds
-        all_bars = self.bars(candidates, session_open)
+        all_bars = self.bars(sorted(set(candidates) | {"SPY"}), session_open)
+        if not market_ok(all_bars.get("SPY", []), now):
+            if self._market_blocked_for != now.date():
+                self.record("filtre_marche", detail="SPY sous son ouverture ou sa VWAP : pas d'achat pour l'instant")
+                self._market_blocked_for = now.date()
+            return self.s.poll_seconds
         prices = self.last_prices(candidates)
         acct = self.trading.get_account()
         equity, cash = float(acct.equity), float(acct.cash)

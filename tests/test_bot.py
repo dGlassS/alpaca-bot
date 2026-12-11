@@ -101,3 +101,15 @@ def test_report_overnight_trade_is_closed_next_day():
         ("2026-11-09", 17, 17.0, "fermeture (lendemain)"),
         ("2026-11-10", 5, None, "encore ouvert"),
     ]
+
+
+def test_market_filter():
+    from bot.strategy import market_ok
+    up = [Bar(OPEN + timedelta(minutes=i), 100 + i * 0.1, 100.2 + i * 0.1, 99.9 + i * 0.1, 100.1 + i * 0.1, 1000)
+          for i in range(20)]
+    down = [Bar(OPEN + timedelta(minutes=i), 100 - i * 0.1, 100.1 - i * 0.1, 99.8 - i * 0.1, 99.9 - i * 0.1, 1000)
+            for i in range(20)]
+    now = OPEN + timedelta(minutes=21)
+    assert market_ok(up, now) is True
+    assert market_ok(down, now) is False
+    assert market_ok([], now) is False

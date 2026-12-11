@@ -18,7 +18,7 @@ class Limits:
     cash_buffer_usd: float = 1_000.0
     # Heures de New York.
     no_entries_before: time = time(9, 45)
-    no_entries_after: time = time(15, 30)
+    no_entries_after: time = time(11, 30)   # les cassures tardives marchent moins bien
     flatten_at: time = time(15, 55)
 
 

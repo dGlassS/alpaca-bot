@@ -15,6 +15,7 @@ class Bar:
     high: float
     low: float
     close: float
+    volume: float = 0.0
 
 
 @dataclass(frozen=True)
@@ -106,3 +107,17 @@ def size_plan(plan: Plan, limits: Limits, equity: float, cash: float) -> Plan:
     by_size = math.floor(cap / plan.entry) if cap > 0 else 0
     qty = max(0, min(by_risk, by_size))
     return Plan(plan.symbol, qty, plan.entry, plan.stop, plan.target)
+
+
+def market_ok(spy_bars: Sequence[Bar], now: datetime) -> bool:
+    """Filtre de tendance : on n'achète que si le marché global (SPY) monte aujourd'hui,
+    c'est-à-dire si son dernier prix est au-dessus de son ouverture ET de sa VWAP du jour."""
+    done = [b for b in spy_bars if b.ts + timedelta(minutes=1) <= now]
+    if not done:
+        return False
+    vol = sum(b.volume for b in done)
+    if vol <= 0:
+        return False
+    vwap = sum((b.high + b.low + b.close) / 3 * b.volume for b in done) / vol
+    last = done[-1].close
+    return last > done[0].open and last > vwap
