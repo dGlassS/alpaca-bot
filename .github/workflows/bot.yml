@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: "15 22 * * 5"          # rapport du vendredi, après la clôture
   push:
-    branches: [run]                  # un push sur la branche run lance une séance complète
+    branches: [run, stop]                  # un push sur la branche run lance une séance complète
   workflow_dispatch:
     inputs:
       task:
@@ -21,7 +21,7 @@ permissions:
 
 concurrency:
   group: alpaca-bot
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.ref == 'refs/heads/stop' }}
 
 jobs:
   run:
@@ -52,8 +52,12 @@ jobs:
             git init -q -b journal jr && git -C jr remote add origin "$URL"
           fi
 
+      - name: Arrêt définitif (tout fermer)
+        if: github.ref == 'refs/heads/stop'
+        run: python -m bot.stop
+
       - name: Faire tourner le bot (1 heure)
-        if: env.IS_REPORT != 'true'
+        if: env.IS_REPORT != 'true' && github.ref != 'refs/heads/stop'
         env:
           BOT_MAX_MINUTES: ${{ inputs.minutes || (github.event_name == 'push' && '340') || '60' }}
           BOT_FLATTEN_BEFORE_END: ${{ github.event_name == 'push' && '1' || '0' }}
