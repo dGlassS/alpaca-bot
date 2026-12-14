@@ -109,3 +109,4 @@
 {"time": "2026-12-14T09:38:09-05:00", "event": "demarrage", "mode": "paper", "watchlist": ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "AMD", "TSLA", "META", "AMZN", "GOOGL"]}
 {"time": "2026-12-14T09:46:15-05:00", "event": "achat", "symbol": "SPY", "qty": 14, "entry": 711.09, "stop": 708.79, "target": 715.69, "max_loss": 32.2, "reward_risk": 2.0, "order_id": "2a8f96aa-df95-4422-acf5-714de8330b2c"}
 {"time": "2026-12-14T09:46:15-05:00", "event": "achat", "symbol": "QQQ", "qty": 11, "entry": 649.63, "stop": 645.14, "target": 658.61, "max_loss": 49.39, "reward_risk": 2.0, "order_id": "ef82f50c-7725-4029-a3eb-1efceede0942"}
+{"time": "2026-12-14T10:48:08-05:00", "event": "position_fermee", "symbol": "SPY", "qty": 14.0, "entree": 710.89, "sortie": 708.86, "resultat": -28.39, "par": "stop"}
