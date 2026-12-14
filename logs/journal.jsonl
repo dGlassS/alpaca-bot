@@ -106,3 +106,6 @@
 {"time": "2026-12-11T09:58:54-05:00", "event": "position_fermee", "symbol": "AMD", "qty": 11.0, "entree": 410.96, "sortie": 405.96, "resultat": -54.97, "par": "stop"}
 {"time": "2026-12-11T10:24:10-05:00", "event": "achat", "symbol": "QQQ", "qty": 15, "entry": 637.06, "stop": 634.22, "target": 642.74, "max_loss": 42.6, "reward_risk": 2.0, "order_id": "6983f446-490d-4a18-8b06-ce88fca9f4aa"}
 {"time": "2026-12-11T15:10:40-05:00", "event": "demarrage", "mode": "paper", "watchlist": ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "AMD", "TSLA", "META", "AMZN", "GOOGL"]}
+{"time": "2026-12-14T09:38:09-05:00", "event": "demarrage", "mode": "paper", "watchlist": ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "AMD", "TSLA", "META", "AMZN", "GOOGL"]}
+{"time": "2026-12-14T09:46:15-05:00", "event": "achat", "symbol": "SPY", "qty": 14, "entry": 711.09, "stop": 708.79, "target": 715.69, "max_loss": 32.2, "reward_risk": 2.0, "order_id": "2a8f96aa-df95-4422-acf5-714de8330b2c"}
+{"time": "2026-12-14T09:46:15-05:00", "event": "achat", "symbol": "QQQ", "qty": 11, "entry": 649.63, "stop": 645.14, "target": 658.61, "max_loss": 49.39, "reward_risk": 2.0, "order_id": "ef82f50c-7725-4029-a3eb-1efceede0942"}
